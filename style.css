@@ -1,0 +1,172 @@
+:root {
+  --cream: #fff8f0;
+  --pink: #ffc0cb;
+  --rose: hsl(340, 100%, 74%);
+  --mint: #ffc0cb;
+  --choco: #5a3e2b;
+  --shadow: 0 6px 12px rgba(0,0,0,0.1);
+  --radius: 18px;
+}
+
+/* Reset & base */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--cream);
+  color: var(--choco);
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+
+/* Navbar */
+header {
+  background: var(--pink);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  padding: 10px 20px;
+}
+.logo {
+  font-family: "Baloo 2", cursive;
+  font-weight: 700;
+}
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+.nav a {
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.nav a:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--rose);
+  color: white;
+}
+.hero h2 {
+  font-family: "Baloo 2", cursive;
+  font-size: 2.2rem;
+}
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: var(--mint);
+  color: var(--choco);
+  border-radius: 25px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: var(--pink);
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: "Baloo 2", cursive;
+}
+
+/* Menu grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+.card h3 {
+  margin: 8px 0 4px;
+}
+.card p {
+  font-weight: 600;
+  color: var(--rose);
+}
+
+/* Review */
+.review-card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+}
+.stars {
+  color: gold;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+.review-card h4 {
+  margin: 5px 0;
+  font-weight: 700;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: auto;
+}
+form input, form select, form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-family: inherit;
+}
+form button {
+  background: var(--rose);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+form button:hover {
+  background: var(--pink);
+}
+
+/* Footer */
+footer {
+  background: var(--pink);
+  text-align: center;
+  padding: 20px;
+  font-weight: 700;
+}
